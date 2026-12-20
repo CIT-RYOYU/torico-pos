@@ -62,5 +62,8 @@ next-env.d.ts
 .wrangler/
 /.demo-build/
 
-# デザイン依頼で受け取った公式原本（公開しない）
-/docs/design-brief/received/originals/
+# 内部向け（公開しない）
+/CLAUDE.md
+/AGENTS.md
+/docs/tasks.md
+/docs/design-brief/

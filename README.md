@@ -68,7 +68,6 @@ PUBLIC_STATUS_TOKEN=<PUSH_TOKEN と同じ値>
 
 - [docs/spec.md](docs/spec.md) — 仕様
 - [docs/design.md](docs/design.md) — デザイン指針（完成イメージ：[docs/mock/mock.png](docs/mock/mock.png)）
-- [docs/tasks.md](docs/tasks.md) — 実装タスク
 - [docs/network.md](docs/network.md) — 本番サーバーとネットワークの準備
 - [docs/event-day.md](docs/event-day.md) — 当日の運用手順
 
